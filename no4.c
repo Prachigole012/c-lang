@@ -13,11 +13,12 @@ void main()
 	
 	if(a>b){
 		printf("the max value is %d:",a);
-		if(b>c){
-			printf("the max value is %d",b);
+		if(a>c){
+			printf("the max value is %d",a);
 		}
-		if (c>d){
-			printf("the max value of %d",c);
+		}
+		if (a>d){
+			printf("the max value of %d",a);
 		}
 		else{
 			printf("the max value of %d",d);
