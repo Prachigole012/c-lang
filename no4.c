@@ -12,7 +12,6 @@ void main()
 	scanf("%d", &d);
 	
 	if(a>b){
-		printf("the max value is %d:",a);
 		if(a>c){
 			printf("the max value is %d",a);
 		}
