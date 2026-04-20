@@ -15,16 +15,16 @@ void main()
 	
 	if(a>=b){
 		if(a>=c){
-			printf("the max value is %d",a);
+//			printf("the max value is %d",a);
 			if(a>=d){
-				printf("the max value is %d",a);
+//				printf("the max value is %d",a);
 				if(a>=e){
 					printf("the max value is %d",a);
 				}else{
 					printf("the max value is %d",e);
 				}
 			}else{
-				printf("the max value is %d",d);
+//				printf("the max value is %d",d);
 				if(d>=e){
 					printf("the max value is %d",d);
 				}else{
@@ -32,34 +32,35 @@ void main()
 				}
 			}
 		}else{
-			printf("the max value is %d",c);
+//			printf("the max value is %d",c);
 			if(c>=d){
-				printf("the max value is %d",c);
+//				printf("the max value is %d",c);
 				if(c>=e){
 					printf("the max value is %d",c);
 				}else{
 					printf("the max value is %d",e);
 				}
-			}else
-			printf("the max value is %d",d);
-			if(d>=e){
-				printf("the max value is %d",d);
 			}else{
-				printf("the max value is %d",e);
+//				printf("the max value is %d",d);
+				if(d>=e){
+					printf("the max value is %d",d);
+				}else{
+					printf("the max value is %d",e);
+				}
 			}
 		}
 	}else{
-		if(a>=c){
-			printf("the max value is %d",a);
-			if(a>=d){
-				printf("the max value is %d",a);
-				if(a>=e){
-					printf("the max value is %d",a);
+		if(b>=c){
+//			printf("the max value is %d",b);
+			if(b>=d){
+//				printf("the max value is %d",b);
+				if(b>=e){
+					printf("the max value is %d",b);
 				}else{
 					printf("the max value is %d",e);
 				}
 			}else{
-				printf("the max value is %d",d);
+//				printf("the max value is %d",d);
 				if(d>=e){
 					printf("the max value is %d",d);
 				}else{
@@ -67,16 +68,16 @@ void main()
 				}
 			}
 		}else{
-			printf("the max value is %d",c);
+//			printf("the max value is %d",c);
 			if(c>=d){
-				printf("the max value is %d",c);
+//				printf("the max value is %d",c);
 				if(c>=e){
 					printf("the max value is %d",c);
 				}else{
 					printf("the max value is %d",e);
 				}
 			}else
-			printf("the max value is %d",d);
+//			printf("the max value is %d",d);
 			if(d>=e){
 				printf("the max value is %d",d);
 			}else{
